@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "src/renderer/*"
+      ],
+      "@components/*": [
+        "src/renderer/components/*"
+      ],
+      "@pages/*": [
+        "src/renderer/pages/*"
+      ],
+      "@ui/*": [
+        "src/renderer/components/ui/*"
+      ],
+      "@lib/*": [
+        "src/renderer/lib/*"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+node_modules/
+dist/
+dist-electron/
+dist_server/
+out/
+.venv/
+.venv-ml/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.db
+essays.db
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+training/data/*.csv
+training/data/*.tsv
+!training/data/.gitkeep
+ChatGPT Image Apr 18, 2026, 07_13_47 PM.png
+
+# Generated packaging outputs
+build/packaged-runtime-test/
+build/relocate-test/
+build/pyinstaller/work/
+release/win-unpacked/
+release/*.exe
+release/*.blockmap
